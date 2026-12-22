@@ -31,6 +31,7 @@ dotfiles.root = "{{ mise_config_dir | canonicalize | dirname | dirname }}"
 "~/.config/blogsync" = {}
 "~/.config/ghostty" = { variants = [{ os = "macos" }] }
 "~/.config/karabiner" = { variants = [{ os = "macos" }] }
+"~/.config/rex" = { variants = [{ os = "macos" }] }
 
 # --- Claude Code ---
 "~/.claude/settings.json" = {}

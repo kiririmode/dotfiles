@@ -54,6 +54,7 @@
 "brew-cask:docker-desktop" = { os = "macos" }           # Dockerコンテナ実行環境
 "brew-cask:emacs-app" = { os = "macos" }                # Emacsテキストエディタ
 "brew-cask:ghostty" = { os = "macos" }                  # GPU高速化ターミナルエミュレータ
+"brew-cask:rex-app" = { os = "macos" }                  # Rex（Superlogical の端末・マルチプレクサー）。brew:rex は同名の別ソフトなので使わない
 "brew-cask:visual-studio-code" = { os = "macos" }       # VS Code - 汎用コードエディタ
 "brew-cask:wireshark-app" = { os = "macos" }            # ネットワークプロトコルアナライザ
 "brew-cask:copilot-cli" = { os = "macos" }              # GitHub Copilot CLI
