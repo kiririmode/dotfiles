@@ -20,7 +20,7 @@ show_all_files = true
 # Rex.app の設定のうち、~/.config/rex/init.lua に書けないもの。
 # アプリの設定画面で変えた値はここに戻らないので、残したい変更はここを書き換える。
 [bootstrap.settings.macos.defaults]
-"com.superlogical.rex" = { "Workspace.terminalFontPointSize" = 11.0 } # 端末のフォントサイズ（pt）
+"com.superlogical.rex" = { "Workspace.terminalFontPointSize" = 10.0 } # 端末のフォントサイズ（pt）
 
 [bootstrap.directories."~/Pictures/screenshot"]
 os = "macos"
