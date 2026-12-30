@@ -10,6 +10,7 @@ author: kiririmode
 dependencies:
   apm:
     - mattpocock/skills#v1.3.2
+    - anthropics/skills
     - coji/natural-japanese#v1.5.0
     - nanaism/yomiyasu
     - herdrdev/herdr#v0.9.5
