@@ -30,3 +30,5 @@ experimental = true
 
 # シムの代わりにPATHを使用（高速）
 legacy_version_file = true
+idiomatic_version_file_enable_tools = ["node"]
+trusted_config_paths = ["/Users/kiririmode/src/github.com/kiririmode/brain"]
