@@ -119,8 +119,11 @@
 # node = "lts" の版が上がるたびに新しい node から消えるので、mise の npm backend で入れる。
 # better-sqlite3 はネイティブモジュールで、install スクリプトがないと .node ができない。
 # node-llama-cpp は postinstall で llama.cpp のバイナリを用意する。この2つだけ実行を許す。
-# 版は brain の .qmd 索引を作った 2.5.3 に揃える。
-"npm:@tobilu/qmd" = { version = "2.5.3", allow_builds = ["better-sqlite3", "node-llama-cpp"] }
+# 版は brain の配布用イメージ（context-layer/search-image/Dockerfile の QMD_VERSION）に揃える。
+# 2.9.0 は索引を新しい形に変換し、変換後の索引は 2.5.3 では使えない。
+# stdout-update 4.1.2 は作者が手元から公開した版で、公開元の証明がないため検査で止まる。
+# 壊れた 4.1.1 の修正版であること（keindev/stdout-update#1161）と差分を確かめ、この版だけ例外にする。
+"npm:@tobilu/qmd" = { version = "2.9.0", allow_builds = ["better-sqlite3", "node-llama-cpp"], trust_policy_excludes = ["stdout-update@4.1.2"] }
 # playwright-cli（Playwright のブラウザ操作 CLI）。macOS は上の brew:playwright-cli が入れる。
 # Linux は aqua に無いので npm backend で入れる。ネイティブモジュールを持たないので、node の版上げ後もそのまま動く。
 "npm:@playwright/cli" = { version = "latest", os = ["linux"] }
