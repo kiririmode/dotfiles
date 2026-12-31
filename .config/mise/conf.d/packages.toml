@@ -108,7 +108,7 @@
 "aqua:linebender/resvg" = { version = "latest", os = ["linux"] } # SVG を PNG に変換するレンダラ
 "aqua:github/copilot-cli" = { version = "latest", os = ["linux"] } # GitHub Copilot CLI（macOS は上の brew-cask:copilot-cli）
 # blogsync は両 OS で mise が入れる（旧 go-tools.sh は darwin 用バイナリ固定だった）
-"github:x-motemen/blogsync" = "0.20.1"
+"github:x-motemen/blogsync" = "0.21.1"
 # ax（エージェント向けの curl）。スキルは ~/.apm/apm.yml の yusukebe/ax が配置する。
 # スキルの記述とフラグを一致させるため、apm.yml のタグと同じ版に揃える。
 "github:yusukebe/ax" = "0.1.25"
